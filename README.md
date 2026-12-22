@@ -13,6 +13,18 @@ npm run dev
 
 The app opens with a sample auction and saves changes in this browser. You can try the auction controls without configuring a service.
 
+## Android APK
+
+The Android wrapper is built with Capacitor. To build locally, install Android Studio and the Android SDK, then run:
+
+```sh
+npm run build:android
+cd android
+./gradlew assembleDebug
+```
+
+The debug APK is written to `android/app/build/outputs/apk/debug/app-debug.apk`. Alternatively, run **Build Android APK** from the repository's Actions tab and download the `crease-auction-android-debug` artifact. This is a debug APK for direct testing, not a Play Store-signed release.
+
 ## Enable shared live auctions
 
 Live sharing uses Supabase (database, authentication, and Realtime).

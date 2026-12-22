@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Crease Auction</string>
+    <string name="title_activity_main">Crease Auction</string>
+    <string name="package_name">com.creaseauction.app</string>
+    <string name="custom_url_scheme">com.creaseauction.app</string>
+</resources>
